@@ -1,0 +1,20 @@
+[
+    {
+        "id": 2,
+        "nombre": "Jose",
+        "apellido": "Torrez",
+        "edad": "234",
+        "foto": "assets\/images\/1756704464_0b39ee21-e878-4595-b1b6-e4368496baa2.jpg",
+        "grado": "Universitario",
+        "telefono": "8827299944"
+    },
+    {
+        "id": 3,
+        "nombre": "Jose",
+        "apellido": "Torrez",
+        "edad": "23",
+        "foto": "assets\/images\/1756740007_unnamed.jpg",
+        "grado": "Universitario",
+        "telefono": "88272999"
+    }
+]
